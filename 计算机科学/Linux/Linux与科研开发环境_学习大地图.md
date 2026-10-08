@@ -3,16 +3,24 @@ status: polished
 session_state: paused
 course_id: CS-LINUX
 course: Linux与科研开发环境
-last_updated: 2026-10-07
+last_updated: "2026-10-08"
 goal: 用Linux支持FEALPy与数学计算科研，能够协作配置、解释命令、核查结果、修改和排查常见问题
-current_waypoint: LX00
+current_waypoint: "LX00"
 mastery_level: unknown
 completed_sections: []
-persistence_mode: chat-deferred
-next_action: 打开LX00交流文档，从Q1观察提示符和讨论命令执行开始
+persistence_mode: "realtime"
+next_action: "读取当前节点文档的真实断点和资料索引；先简短连接主线，再继续主题讲解与综合回顾"
+current_document: "LX00_认识当前终端与环境_交流文档.md"
+material_index: "01_资料/资料索引.md"
 ---
 
 # Linux与科研开发环境学习大地图
+
+## 当前学习入口
+
+[当前节点学习交互文档](<LX00_认识当前终端与环境_交流文档.md>) · [资料索引](<01_资料/资料索引.md>) · [学习流程](<../../学习体系_流程规范.md>)
+
+当前节点：**LX00**。详细问答、习题、评价与复习计划集中在节点文档；进入下一节点时定位或创建其文档，并衔接上一节点复习。中期扩展保留已有 ID 和证据；期中、期末检测按当前地图范围开展。
 
 ## 当前目标与入口
 
@@ -391,7 +399,7 @@ flowchart TD
 
 第一轮在主题结束时，用当前任务检查解释、操作与结果核查；第二轮通常3–7日后，以一个参数、目录或输出变式检查保持情况。失败时只补具体缺口，不把整章重学作为默认动作。
 
-学习档案沿用一据点一主记录，例如LX01_路径目录与帮助_交流文档.md；实际进入时建立，后续原位追加。默认chat-deferred，明确要求归档时批量更新。代码、课程地图与主档案互相引用。
+学习档案沿用一据点一主记录，例如LX01_路径目录与帮助_交流文档.md；实际进入时建立，后续原位追加。默认 realtime，实质学习回合实时更新节点文档。代码、课程地图与主档案互相引用。
 
 续学先读课程README、本地图、当前交流文档和资料索引，再恢复待答问题；教材页段按本次任务实际核读。已导入Anki的原子卡片由Anki调度，多步操作回到实操复习。
 

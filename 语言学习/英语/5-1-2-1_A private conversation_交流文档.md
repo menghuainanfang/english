@@ -4,12 +4,13 @@ confidence: 30
 session_state: paused
 review_due: 
 date: 2026-08-31
-last_updated: 2026-08-31
+last_updated: "2026-10-08"
 course: 新概念英语第二册
 tags:
   - 类型/英语学习档案
   - 学科/英语
 english_level: basic
+persistence_mode: "realtime"
 ---
 
 # 5-1-2-1 A private conversation
@@ -113,3 +114,12 @@ english_level: basic
 |------|---------|------|
 | 生词（随学随加，已学 theatre） | 2026-09-01（+1 天） | 生词本 E→C / C→E |
 | 背诵回检 | 学完后 +3 天 | 抽背回检 |
+
+
+## 费曼输出与主动提问
+
+节点学习结束或复习时，用自己的话连接核心概念、条件和例子，并提出疑问；已有等价输出直接复用。已完成节点保留历史证据，不追加重复检验。
+
+## 复习衔接与记录
+
+沿用已有两轮状态和豁免。首轮结束后确定复习日期，进入下一节点时读取此计划，到期执行。实际日期、回答、提示程度和下一步记录在本文件。
