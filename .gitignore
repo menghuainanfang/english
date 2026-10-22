@@ -17,3 +17,20 @@
 *z-library*
 *1lib*
 *z-lib*
+
+# 本地工具、环境和运行文件
+**/程序与环境/
+**/课程仓库/
+**/.git/
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+.env
+.env.*
+.codex/
+.claude/
+*.pem
+*.key
+
+# 延续仓库既有的课程公开范围
+/人工智能与机器学习/
